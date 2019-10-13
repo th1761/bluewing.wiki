@@ -16,7 +16,7 @@ See pandoc.org for details.
 
 [[SfxRt User Guide|SfxRt User Guide]]
 
-Here's a link to a page I created in a subfolder of the wiki using the repository:  [Topic1](topic1/Home.md)
+Here's a link to a page I created in a subfolder of the wiki using the repository:  [Topic1](topic1/Topic1Home.md)
 
 ***
 
