@@ -12,6 +12,7 @@ Here's a wiki page converted from docx using
 `pandoc "SfxRt User Guide.docx" -o SfxRt_User_Guide.md -s --extract-media=SfxRt_User_Guide_media`
 
 with lots of manual intervention to get the images uploaded and linked correctly.
+See pandoc.org for details.
 
 [[SfxRt User Guide|SfxRt User Guide]]
 
