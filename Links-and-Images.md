@@ -20,7 +20,7 @@ Here's a link to a page I created in a subfolder of the wiki using the repositor
 
 [topic1](/topic1/Topic1Home.md)
 
-[topic1](Topic1Home2.md)
+[[topic1|Topic1Home2.md]]
 
 ***
 
