@@ -1,5 +1,7 @@
 Here's a google docs [document](https://docs.google.com/document/d/1vxHIS313ypn81I6N0siXYMWxyl-DLFoLu8Zz-Vhfhak).
 
+Here's a pdf in the repository: [[/images/Minicourse Boundary in Overlay Plane.pdf|Minicourse Boundary in Overlay Plane]]
+
 Here's a wiki page converted from docx using
 
 `pandoc "SfxRt User Guide.docx" -o SfxRt_User_Guide.md -s --extract-media=SfxRt_User_Guide_media`
