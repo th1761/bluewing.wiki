@@ -12,6 +12,7 @@ Here's a wiki page converted from docx using
 `pandoc "SfxRt User Guide.docx" -o SfxRt_User_Guide.md -s --extract-media=SfxRt_User_Guide_media`
 
 with lots of manual intervention to get the images uploaded and linked correctly.
+See pandoc.org for details.
 
 [[SfxRt User Guide|SfxRt User Guide]]
 
@@ -24,6 +25,10 @@ Images can live in the repository, or in the wiki's repository.  Web GUI can't s
 instead of
 
 `![](/images/SfxRt_User_Guide/image1.png)`
+
+HTML-format reference with size override:
+ 
+<img src="https://github.com/th1761/bluewing/wiki/images/SfxRt_User_Guide/image1.png" width="100">
 
 ***
 
