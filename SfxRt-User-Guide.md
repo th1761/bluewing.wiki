@@ -19,15 +19,19 @@ the silo group from which the node takes its values, e.g.
 top=level group named "misc":
 
 Double square brackets:
+
 [[/images/SfxRt_User_Guide/image1.png|my image]]
 
 Top-level image:
+
 ![](/images/SfxRt_User_Guide_image1.png)
 
 Ref to image in repository:
+
 ![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png)
 
 Ref to image with size override:
+
 <img src="https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png" width="100">
 
 A SiloDataPlugin node referencing looks like this:
