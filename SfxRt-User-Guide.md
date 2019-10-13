@@ -24,7 +24,7 @@ the silo group from which the node takes its values, e.g.
 "misc/my\_data/data1". Here's a group named "data1" under a new
 top=level group named "misc":
 
-https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png
+![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png)
 
 ![](SfxRt_User_Guide_media/media/image1.png){width="2.1666666666666665in"
 height="1.71875in"}
