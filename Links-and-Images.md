@@ -20,7 +20,9 @@ Here's a link to a page I created in a subfolder of the wiki using the repositor
 
 [topic1](/topic1/Topic1Home)
 
-[[first topic | Topic1Home2]]
+[[first topic - top level | Topic1Home2]]
+
+[[first topic - in folder | Topic1Home]]
 
 ***
 
