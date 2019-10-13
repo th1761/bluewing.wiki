@@ -1,9 +1,12 @@
 Here's a google docs [document](https://docs.google.com/document/d/1vxHIS313ypn81I6N0siXYMWxyl-DLFoLu8Zz-Vhfhak).
 
 Here's a wiki page converted from docx using
+
 `pandoc "SfxRt User Guide.docx" -o SfxRt_User_Guide.md -s --extract-media=SfxRt_User_Guide_media`
 
 [[SfxRt User Guide|SfxRt User Guide]]
+
+***
 
 Images can live in the repository, or in the wiki's repository.  Web GUI can't show images or directory structure of wiki repository - need to clone it locally, where you can create structure.  To reference wiki image, need to use the double-square-bracket notation, e.g. 
 
@@ -12,6 +15,8 @@ Images can live in the repository, or in the wiki's repository.  Web GUI can't s
 instead of
 
 `![](/images/SfxRt_User_Guide/image1.png)`
+
+***
 
 We can commit to and show images from the repository:
 [[https://github.com/th1761/bluewing/blob/master/Overview/Camera%20Delays%20190110%20tph.png]]
