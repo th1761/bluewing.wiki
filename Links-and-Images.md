@@ -1,5 +1,7 @@
 Here's a google docs [document](https://docs.google.com/document/d/1vxHIS313ypn81I6N0siXYMWxyl-DLFoLu8Zz-Vhfhak).
 
+Here's a docx in Dropbox: [Overview](https://www.dropbox.com/s/u0epyemnn2p3nqt/SfxRt%20User%20Guide.docx?dl=0)
+
 Here's a pdf in the repository:
 [Overview](https://github.com/th1761/bluewing/blob/master/Overview/Liveline%20Overview.pdf),
 and in Dropbox:
