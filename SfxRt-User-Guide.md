@@ -18,23 +18,12 @@ the silo group from which the node takes its values, e.g.
 "misc/my\_data/data1". Here's a group named "data1" under a new
 top=level group named "misc":
 
-[[/images/SfxRt_User_Guide/image1.png|my image]]
+[[/images/SfxRt_User_Guide/image1.png]]
 
-![](/images/SfxRt_User_Guide_image1.png)
-
-![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png)
-
-<img src="https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png" width="100">
-
-![](SfxRt_User_Guide_media/media/image1.png){width="2.1666666666666665in"
-height="1.71875in"}
 
 A SiloDataPlugin node referencing looks like this:
 
-![](SfxRt_User_Guide_media/media/image2.png)
-
-{width="4.239583333333333in"
-height="3.8333333333333335in"}
+[[/images/SfxRt_User_Guide/image2.png]]
 
 Note that unspecified fields have their default values.
 
@@ -44,13 +33,11 @@ can supply different values for different PCs. Here's a group named
 "my\_data" whose"I1" and "s1" values have been specified for the "hp7"
 PC:
 
-![](SfxRt_User_Guide_media/media/image3.png){width="3.5104166666666665in"
-height="4.65625in"}
+[[/images/SfxRt_User_Guide/image3.png]]
 
 The node referencing it looks like this:
 
-![](SfxRt_User_Guide_media/media/image4.png){width="4.208333333333333in"
-height="3.6979166666666665in"}
+[[/images/SfxRt_User_Guide/image4.png]]
 
 Add groups to the silo
 ----------------------
