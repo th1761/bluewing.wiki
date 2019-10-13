@@ -18,6 +18,8 @@ See pandoc.org for details.
 
 Here's a link to a page I created in a subfolder of the wiki using the repository:  [Topic1](topic1/Topic1Home.md)
 
+[topic1](/topic1/Topic1Home.md)
+
 ***
 
 Images can live in the repository, or in the wiki's repository.  Web GUI can't show images or directory structure of wiki repository - need to clone it locally, where you can create structure.  To reference wiki image, need to use the double-square-bracket notation, e.g. 
