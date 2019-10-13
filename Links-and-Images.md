@@ -7,9 +7,6 @@ Here's a pdf in the repository:
 and in Dropbox:
 [Overview](https://www.dropbox.com/s/d3sg2tq8ikxg6c2/Liveline%20Overview.pdf?dl=0&m=)
 
-HTML-format reference: 
-<img src="/images/SfxRt_User_Guide/image1.png" >
-
 Here's a wiki page converted from docx using
 
 `pandoc "SfxRt User Guide.docx" -o SfxRt_User_Guide.md -s --extract-media=SfxRt_User_Guide_media`
@@ -27,6 +24,10 @@ Images can live in the repository, or in the wiki's repository.  Web GUI can't s
 instead of
 
 `![](/images/SfxRt_User_Guide/image1.png)`
+
+HTML-format reference with size override:
+ 
+<img src="https://github.com/th1761/bluewing/wiki/images/SfxRt_User_Guide/image1.png" width="100">
 
 ***
 
