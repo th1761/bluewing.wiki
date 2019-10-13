@@ -1,6 +1,9 @@
 Here's a google docs [document](https://docs.google.com/document/d/1vxHIS313ypn81I6N0siXYMWxyl-DLFoLu8Zz-Vhfhak).
 
-Here's a pdf in the repository: [Overview](https://github.com/th1761/bluewing/blob/master/Overview/Liveline%20Overview.pdf)
+Here's a pdf in the repository:
+[Overview](https://github.com/th1761/bluewing/blob/master/Overview/Liveline%20Overview.pdf),
+and in Dropbox:
+[Overview](https://www.dropbox.com/s/d3sg2tq8ikxg6c2/Liveline%20Overview.pdf?dl=0&m=)
 
 Here's a wiki page converted from docx using
 
