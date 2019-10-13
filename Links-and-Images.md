@@ -22,6 +22,10 @@ Here's a link to a page I created in a subfolder of the wiki using the repositor
 
 [[first topic - top level | Topic1Home2]]
 
+You can use a local repository to put md pages into a folder hierarchy, but they
+still have a flat name (not a path) you link to, so md files have to have unique names,
+even if they are in subfolders of the wiki.
+
 [[first topic - in folder | Topic1Home]]
 
 ***
