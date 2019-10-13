@@ -20,7 +20,7 @@ top=level group named "misc":
 
 ![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png)
 
-<img src="https://github.com/favicon.ico" width="48">
+<img src="https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png" width="100">
 
 ![](SfxRt_User_Guide_media/media/image1.png){width="2.1666666666666665in"
 height="1.71875in"}
