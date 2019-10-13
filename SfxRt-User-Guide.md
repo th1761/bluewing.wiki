@@ -1,9 +1,3 @@
----
-title: SailFxRT User Guide
----
-
-9/12/19 tph
-
 Using the SiloDataPlugin Node Plugin
 ====================================
 
@@ -26,12 +20,16 @@ top=level group named "misc":
 
 ![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png)
 
+![](https://github.com/th1761/bluewing/blob/master/Overview/SfxRt_User_Guide_media/media/image1.png | width=50)
+
 ![](SfxRt_User_Guide_media/media/image1.png){width="2.1666666666666665in"
 height="1.71875in"}
 
 A SiloDataPlugin node referencing looks like this:
 
-![](SfxRt_User_Guide_media/media/image2.png){width="4.239583333333333in"
+![](SfxRt_User_Guide_media/media/image2.png)
+
+{width="4.239583333333333in"
 height="3.8333333333333335in"}
 
 Note that unspecified fields have their default values.
