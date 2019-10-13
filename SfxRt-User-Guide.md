@@ -22,9 +22,13 @@ Double square brackets:
 
 [[/images/SfxRt_User_Guide/image1.png|my image]]
 
-Top-level image:
+Parentheses:
 
-![](/images/SfxRt_User_Guide_image1.png)
+![](/images/SfxRt_User_Guide/image1.png)
+
+Double square brackets top-level:
+
+[[/images/SfxRt_User_Guide_image1.png|my image]]
 
 Ref to image in repository:
 
