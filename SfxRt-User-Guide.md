@@ -17,6 +17,7 @@ node named SiloPath. This is a string that holds the full path name of
 the silo group from which the node takes its values, e.g.
 "misc/my\_data/data1". Here's a group named "data1" under a new
 top=level group named "misc":
+![an image](/images/SfxRt_User_Guide/image1.png)
 
 ![](/images/SfxRt_User_Guide_image1.png)
 
